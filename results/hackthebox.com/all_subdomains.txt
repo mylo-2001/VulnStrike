@@ -1,0 +1,102 @@
+academy-05.hackthebox.com
+academy-cdn.hackthebox.com
+academy.hackthebox.com
+academy-storage.hackthebox.com
+account.hackthebox.com
+affiliate.hackthebox.com
+ai.hackthebox.com
+airflow.data-dev.hackthebox.com
+analytics-dev.hackthebox.com
+analytics.hackthebox.com
+api.jobs.hackthebox.com
+api.jobs.stg.hackthebox.com
+app.hackthebox.com
+app-new.hackthebox.com
+app-test.hackthebox.com
+artemis.hackthebox.com
+atlas.hackthebox.com
+/bin/sh: 1: gf: not foundenterprise.hackthebox.com
+cdn.hackthebox.com
+certificates.hackthebox.com
+challenges-cdn.hackthebox.com
+ctf-api.hackthebox.com
+ctf.hackthebox.com
+data.hackthebox.com
+dbt.data-dev.hackthebox.com
+dev.hackthebox.com
+enterprise-01.hackthebox.com
+enterprise-02.hackthebox.com
+enterprise.hackthebox.com
+enterprise-storage.hackthebox.com
+events.hackthebox.com
+flock-ng-dev.hackthebox.com
+flock-ng.hackthebox.com
+forum.hackthebox.com
+forum-staging.hackthebox.com
+fygapokei.hackthebox.com
+get.hackthebox.com
+hackthebox.com
+help.hackthebox.com
+https://academy-cdn.hackthebox.com [[31m403[0m] [[36mAttention Required! | Cloudflare[0m] [[35mCloudflare,Cloudflare Bot Management[0m]
+https://academy.hackthebox.com [[32m200[0m] [[36mBest Online Cybersecurity Courses & Certifications | HTB Academy[0m] [[35mCloudflare,Cloudflare Bot Management,Google Tag Manager,Typekit[0m]
+https://account.hackthebox.com [[32m200[0m] [[36mHTB Account[0m] [[35mCloudflare,Google Tag Manager,Typekit[0m]
+https://analytics.hackthebox.com [[31m403[0m] [[36mAttention Required! | Cloudflare[0m] [[35mCloudflare,Cloudflare Bot Management[0m]
+https://api.jobs.hackthebox.com [[31m404[0m] [[36m404 Not Found[0m] [[35mCloudflare,Cloudflare Bot Management,Envoy[0m]
+https://app.hackthebox.com [[32m200[0m] [[36mHack The Box[0m] [[35mCloudflare,Cloudflare Bot Management,Google Font API,Typekit[0m]
+https://artemis.hackthebox.com [[32m200[0m] [[36mArtemis[0m] [[35mCloudflare,Cloudflare Bot Management,Typekit[0m]
+https://cdn.hackthebox.com [[31m404[0m] [[36mNot Found[0m] [[35mCloudflare,Cloudflare Bot Management[0m]
+https://certificates.hackthebox.com [[31m403[0m] [[36mError ・ Cloudflare Access[0m] [[35mCloudflare,Cloudflare Bot Management[0m]
+https://challenges-cdn.hackthebox.com [[32m200[0m] [[36m[0m] [[35mCloudflare,Cloudflare Bot Management[0m]
+https://ctf.hackthebox.com [[32m200[0m] [[36mHTB Capture The Flag Platform | Find & Play Hacking CTFs![0m] [[35mCloudflare,Google Tag Manager,Typekit[0m]
+https://enterprise.hackthebox.com [[32m200[0m] [[36mHTB Enterprise[0m] [[35mCloudflare,Typekit[0m]
+https://forum.hackthebox.com [[32m200[0m] [[36mHack The Box :: Forums[0m] [[35mCloudflare,Cloudflare Bot Management,Discourse,Ruby on Rails[0m]
+https://fygapokei.hackthebox.com [[32m200[0m] [[36m[0m] [[35mCloudflare,Cloudflare Bot Management[0m]
+https://get.hackthebox.com [[31m404[0m] [[36mFollow us on Instagram[0m] [[35mCloudflare,Cloudflare Bot Management,Cloudflare Network Error Logging,Google Tag Manager,HubSpot,HubSpot CMS Hub[0m]
+https://hackthebox.com [[33m302[0m] [[36m302 Found[0m] [[35mCloudflare[0m]
+https://help.hackthebox.com [[33m302[0m] [[36m[0m] [[35mCloudflare[0m]
+https://jobs.hackthebox.com [[32m200[0m] [[36mCybersecurity Job Board | Jobs by Hack The Box[0m] [[35mCloudflare,Cloudflare Bot Management,Node.js,Nuxt.js,Typekit,Vue.js[0m]
+https://labs.hackthebox.com [[31m404[0m] [[36mOooops![0m] [[35mCloudflare,Cloudflare Bot Management,Typekit[0m]
+https://linkedin.hackthebox.com [[33m302[0m] [[36mRedirecting to https://www.linkedin.com/learning/instructors/hack-the-box[0m] [[35mCloudflare,Cloudflare Bot Management,Envoy[0m]
+https://maintenance.hackthebox.com [[32m200[0m] [[36mHack the Box :: Ongoing Maintenance[0m] [[35mCloudflare,Cloudflare Bot Management,Cloudflare Network Error Logging,Typekit[0m]
+https://mcp.ai.hackthebox.com [[33m307[0m] [[36m[0m] [[35mCloudflare,Cloudflare Bot Management,Envoy[0m]
+https://okt.hackthebox.com [[33m301[0m] [[36m[0m]
+https://parrot-storage.hackthebox.com [[32m200[0m] [[36m[0m] [[35mCloudflare,Cloudflare Bot Management[0m]
+https://referral.hackthebox.com [[33m303[0m] [[36m[0m] [[35mCloudflare,Varnish[0m]
+https://regex-safety-validator.hackthebox.com [[31m403[0m] [[36mError ・ Cloudflare Access[0m] [[35mCloudflare,Cloudflare Bot Management[0m]
+https://resources.hackthebox.com [[31m404[0m] [[36mFollow us on Instagram[0m] [[35mCloudflare,Cloudflare Bot Management,Cloudflare Network Error Logging,Google Tag Manager,HubSpot,HubSpot CMS Hub[0m]
+https://roadmap.hackthebox.com [[32m200[0m] [[36mHack The Box Feedback[0m]
+https://sso.hackthebox.com [[33m302[0m] [[36m302 Found[0m] [[35mCloudflare[0m]
+https://status.hackthebox.com [[32m200[0m] [[36mHack The Box :: Status Page[0m] [[35mAlpine.js,Cloudflare,Laravel,Livewire,Typekit[0m]
+https://t.apc215132.hackthebox.com [[31m404[0m] [[36m[0m]
+https://trust.hackthebox.com [[32m200[0m] [[36mTrust Center | Powered by Drata[0m] [[35mCloudflare,Cloudflare Bot Management,Cloudflare Network Error Logging,Google Font API,React[0m]
+https://wayback.hackthebox.com [[32m200[0m] [[36mHTB Wayback[0m] [[35mCloudflare,Cloudflare Bot Management[0m]
+https://www.hackthebox.com [[32m200[0m] [[36mCyber Mastery: Community Inspired. Enterprise Trusted. | Hack The Box[0m] [[35mCloudflare,Cloudflare Bot Management,Google Tag Manager,Typekit,YouTube[0m]
+jobs.hackthebox.com
+k8s.flock-ng-dev.hackthebox.com
+labs.hackthebox.com
+linkedin.hackthebox.com
+maintenance.hackthebox.com
+mcp.ai.hackthebox.com
+meltano.data-dev.hackthebox.com
+mta-sts.hackthebox.com
+noahbot-dev.hackthebox.com
+noahbot.hackthebox.com
+okt.hackthebox.com
+parrot-storage.hackthebox.com
+proxy.academy.hackthebox.com
+proxy.enterprise-dev.hackthebox.com
+proxy.enterprise.hackthebox.com
+proxy.enterprise-staging.hackthebox.com
+proxy.hackthebox.com
+proxy.www.hackthebox.com
+referral.hackthebox.com
+regex-safety-validator.hackthebox.com
+resources.hackthebox.com
+roadmap.hackthebox.com
+sso.hackthebox.com
+status.hackthebox.com
+tableau.hackthebox.com
+t.apc215132.hackthebox.com
+trust.hackthebox.com
+wayback.hackthebox.com
+www.hackthebox.com

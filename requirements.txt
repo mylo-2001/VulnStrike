@@ -1,0 +1,7 @@
+requests
+paramiko
+pwntools
+dnspython
+colorama
+beautifulsoup4
+jinja2
